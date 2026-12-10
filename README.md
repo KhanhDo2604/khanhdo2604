@@ -127,11 +127,6 @@
  
 <br/>
  
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KhanhDo2604/khanhdo2604/refs/heads/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KhanhDo2604/khanhdo2604/refs/heads/output/github-snake.svg" />
-  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/KhanhDo2604/khanhdo2604/refs/heads/output/github-snake.svg" />
-</picture>
- 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=100&section=footer" width="100%" alt=""/>
+ 
  
